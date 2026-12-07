@@ -1,0 +1,3 @@
+{"loans": [
+{"loan_id":"TR-1001","application_date":"2026-10-05","consummation_date":"2026-11-10","creditor_calendar":{"open_weekdays":["Mon","Tue","Wed","Thu","Fri"],"closed_dates":[]},"loan_estimates":[{"id":"LE1","kind":"initial","provided_date":"2026-10-08","method":"email","received_date":null},{"id":"LE2","kind":"revised","provided_date":"2026-10-21","method":"in_person","received_date":null,"trigger_date":"2026-10-19"}],"closing_disclosures":[{"id":"CD1","kind":"initial","provided_date":"2026-11-02","method":"email","received_date":null,"new_wait_reason":null}],"waivers":{"le_7_day":false,"cd_3_day":false}}
+]}

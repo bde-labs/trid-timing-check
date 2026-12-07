@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trid-timing-check"
+version = "0.1.0"
+description = "Check made-up mortgage timelines against TRID Loan Estimate and Closing Disclosure timing rules (Regulation Z 1026.19(e) and (f))."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["mortgage", "trid", "regulation-z", "tila-respa", "business-days", "compliance", "fintech", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Office/Business :: Financial",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+trid-timing-check = "trid_timing_check.cli:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/trid-timing-check"
+Repository = "https://github.com/bde-labs/trid-timing-check"
+Issues = "https://github.com/bde-labs/trid-timing-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["trid_timing_check*"]
